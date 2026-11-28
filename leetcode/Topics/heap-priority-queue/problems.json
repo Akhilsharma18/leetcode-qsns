@@ -5,7 +5,7 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-11-09T17:45:18.980Z",
+  "updatedAt": "2026-11-28T19:25:14.965Z",
   "problems": [
     {
       "frontendId": "451",
@@ -224,6 +224,26 @@
           "path": "leetcode/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/3505-minimum-operations-to-make-elements-within-k-subarrays-equal.cpp",
           "sha": "1774630ce70d20aedd81cec230fb71005d814fe8",
           "lastSyncedAt": "2026-11-04T18:28:08.200Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3947",
+      "title": "Maximum Number of Items From Sale II",
+      "slug": "maximum-number-of-items-from-sale-ii",
+      "problemName": "3947-maximum-number-of-items-from-sale-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/",
+      "folderPath": "leetcode/3947-maximum-number-of-items-from-sale-ii/",
+      "readmePath": "leetcode/3947-maximum-number-of-items-from-sale-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3947-maximum-number-of-items-from-sale-ii.cpp",
+          "path": "leetcode/3947-maximum-number-of-items-from-sale-ii/3947-maximum-number-of-items-from-sale-ii.cpp",
+          "sha": "499d8f3b95201546e917ca9cf9043065e640bdd7",
+          "lastSyncedAt": "2026-11-28T19:25:14.965Z"
         }
       ]
     },
