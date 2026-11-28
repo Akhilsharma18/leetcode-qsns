@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 89 | 32 | 52 | 5 |
+| 90 | 32 | 53 | 5 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 6 days | 70 |
+| 1 days | 6 days | 71 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-01 | 1 |
 | 2026-11-02 | 1 |
 | 2026-11-04 | 1 |
 | 2026-11-05 | 1 |
@@ -29,27 +28,28 @@ Contains topicwise list of solved problems.
 | 2026-11-22 | 1 |
 | 2026-11-24 | 1 |
 | 2026-11-27 | 1 |
+| 2026-11-29 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 59 | 66% |
+| Array | 60 | 67% |
 | String | 24 | 27% |
 | Dynamic Programming | 19 | 21% |
 | Math | 17 | 19% |
 | Hash Table | 16 | 18% |
 | Matrix | 14 | 16% |
 | Two Pointers | 14 | 16% |
+| Greedy | 11 | 12% |
+| Sorting | 11 | 12% |
 | Depth-First Search | 10 | 11% |
-| Greedy | 10 | 11% |
-| Sorting | 10 | 11% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 148 |
+| [Array](Topics/array/) | 149 |
 | [Backtracking](Topics/backtracking/) | 5 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 3 |
 | [Binary Search](Topics/binary-search/) | 20 |
@@ -78,10 +78,10 @@ Contains topicwise list of solved problems.
 | [Geometry](Topics/geometry/) | 2 |
 | [Graph Theory](Topics/graph/) | 6 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 4 |
-| [Greedy](Topics/greedy/) | 35 |
+| [Greedy](Topics/greedy/) | 36 |
 | [Hash Function](Topics/hash-function/) | 1 |
 | [Hash Table](Topics/hash-table/) | 50 |
-| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 12 |
+| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 13 |
 | [Impartial Game](Topics/impartial-game/) | 2 |
 | [Interactive](Topics/interactive/) | 1 |
 | [Linked List](Topics/linked-list/) | 8 |
@@ -106,7 +106,7 @@ Contains topicwise list of solved problems.
 | [Shortest Path](Topics/shortest-path/) | 2 |
 | [Simulation](Topics/simulation/) | 16 |
 | [Sliding Window](Topics/sliding-window/) | 12 |
-| [Sorting](Topics/sorting/) | 42 |
+| [Sorting](Topics/sorting/) | 43 |
 | [Sprague–Grundy Theorem](Topics/sprague-grundy-theorem/) | 1 |
 | [Stack](Topics/stack/) | 19 |
 | [String](Topics/string/) | 69 |
