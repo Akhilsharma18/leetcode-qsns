@@ -5,8 +5,28 @@
     "name": "Graph Theory",
     "tagId": "24"
   },
-  "updatedAt": "2026-10-30T17:29:51.382Z",
+  "updatedAt": "2026-11-29T18:54:20.381Z",
   "problems": [
+    {
+      "frontendId": "2076",
+      "title": "Process Restricted Friend Requests",
+      "slug": "process-restricted-friend-requests",
+      "problemName": "2076-process-restricted-friend-requests",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/process-restricted-friend-requests/",
+      "folderPath": "leetcode/2076-process-restricted-friend-requests/",
+      "readmePath": "leetcode/2076-process-restricted-friend-requests/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2076-process-restricted-friend-requests.cpp",
+          "path": "leetcode/2076-process-restricted-friend-requests/2076-process-restricted-friend-requests.cpp",
+          "sha": "197418c386156f67dcfc8df18a76fad815bcec10",
+          "lastSyncedAt": "2026-11-29T18:54:20.381Z"
+        }
+      ]
+    },
     {
       "frontendId": "2685",
       "title": "Count the Number of Complete Components",
