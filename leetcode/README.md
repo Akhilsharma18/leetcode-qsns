@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 90 | 32 | 53 | 5 |
+| 92 | 32 | 54 | 6 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 6 days | 71 |
+| 2 days | 6 days | 72 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-02 | 1 |
 | 2026-11-04 | 1 |
 | 2026-11-05 | 1 |
 | 2026-11-07 | 1 |
@@ -29,18 +28,19 @@ Contains topicwise list of solved problems.
 | 2026-11-24 | 1 |
 | 2026-11-27 | 1 |
 | 2026-11-29 | 1 |
+| 2026-11-30 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 60 | 67% |
-| String | 24 | 27% |
+| Array | 61 | 66% |
+| String | 24 | 26% |
 | Dynamic Programming | 19 | 21% |
-| Math | 17 | 19% |
-| Hash Table | 16 | 18% |
-| Matrix | 14 | 16% |
-| Two Pointers | 14 | 16% |
+| Hash Table | 17 | 18% |
+| Math | 17 | 18% |
+| Matrix | 14 | 15% |
+| Two Pointers | 14 | 15% |
 | Greedy | 11 | 12% |
 | Sorting | 11 | 12% |
 | Depth-First Search | 10 | 11% |
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 149 |
+| [Array](Topics/array/) | 150 |
 | [Backtracking](Topics/backtracking/) | 5 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 3 |
 | [Binary Search](Topics/binary-search/) | 20 |
@@ -68,7 +68,7 @@ Contains topicwise list of solved problems.
 | [Data Stream](Topics/data-stream/) | 1 |
 | [Database](Topics/database/) | 3 |
 | [Depth-First Search](Topics/depth-first-search/) | 14 |
-| [Design](Topics/design/) | 1 |
+| [Design](Topics/design/) | 2 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 6 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 46 |
 | [Enumeration](Topics/enumeration/) | 16 |
@@ -76,11 +76,11 @@ Contains topicwise list of solved problems.
 | [Fermat's Little Theorem](Topics/fermats-little-theorem/) | 1 |
 | [Game Theory](Topics/game-theory/) | 12 |
 | [Geometry](Topics/geometry/) | 2 |
-| [Graph Theory](Topics/graph/) | 6 |
+| [Graph Theory](Topics/graph/) | 7 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 4 |
 | [Greedy](Topics/greedy/) | 36 |
 | [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 50 |
+| [Hash Table](Topics/hash-table/) | 51 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 13 |
 | [Impartial Game](Topics/impartial-game/) | 2 |
 | [Interactive](Topics/interactive/) | 1 |
@@ -114,6 +114,6 @@ Contains topicwise list of solved problems.
 | [Tree](Topics/tree/) | 10 |
 | [Trie](Topics/trie/) | 2 |
 | [Two Pointers](Topics/two-pointers/) | 28 |
-| [Union-Find](Topics/union-find/) | 8 |
+| [Union-Find](Topics/union-find/) | 9 |
 | [Zero-Sum Game](Topics/zero-sum-game/) | 7 |
 <!---LeetHub Summary End-->
