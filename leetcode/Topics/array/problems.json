@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-28T19:25:14.965Z",
+  "updatedAt": "2026-11-30T18:24:23.821Z",
   "problems": [
     {
       "frontendId": "1",
@@ -924,6 +924,26 @@
           "path": "leetcode/1331-rank-transform-of-an-array/1331-rank-transform-of-an-array.cpp",
           "sha": "3666f64c26172026b3e058c71314e396fe107c0a",
           "lastSyncedAt": "2026-10-23T17:53:58.326Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1357",
+      "title": "Apply Discount Every n Orders",
+      "slug": "apply-discount-every-n-orders",
+      "problemName": "1357-apply-discount-every-n-orders",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/apply-discount-every-n-orders/",
+      "folderPath": "leetcode/1357-apply-discount-every-n-orders/",
+      "readmePath": "leetcode/1357-apply-discount-every-n-orders/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1357-apply-discount-every-n-orders.cpp",
+          "path": "leetcode/1357-apply-discount-every-n-orders/1357-apply-discount-every-n-orders.cpp",
+          "sha": "b816d79e56ffd05d2ba4878085c1c268618c4f99",
+          "lastSyncedAt": "2026-11-30T18:24:23.821Z"
         }
       ]
     },
