@@ -5,7 +5,7 @@
     "name": "Union-Find",
     "tagId": "23"
   },
-  "updatedAt": "2026-11-29T18:54:20.381Z",
+  "updatedAt": "2026-12-02T14:22:17.101Z",
   "problems": [
     {
       "frontendId": "200",
@@ -24,6 +24,26 @@
           "path": "leetcode/0200-number-of-islands/0200-number-of-islands.cpp",
           "sha": "fc3f37c5784132e23633f8f3b77c1b0225f53489",
           "lastSyncedAt": "2026-10-23T18:03:48.141Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1202",
+      "title": "Smallest String With Swaps",
+      "slug": "smallest-string-with-swaps",
+      "problemName": "1202-smallest-string-with-swaps",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-string-with-swaps/",
+      "folderPath": "leetcode/1202-smallest-string-with-swaps/",
+      "readmePath": "leetcode/1202-smallest-string-with-swaps/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1202-smallest-string-with-swaps.cpp",
+          "path": "leetcode/1202-smallest-string-with-swaps/1202-smallest-string-with-swaps.cpp",
+          "sha": "e748044edc354f03d6587553f1f11b1b24674ac9",
+          "lastSyncedAt": "2026-12-02T14:22:17.101Z"
         }
       ]
     },
