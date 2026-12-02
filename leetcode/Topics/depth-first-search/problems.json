@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-11-21T17:30:53.224Z",
+  "updatedAt": "2026-12-02T14:22:17.101Z",
   "problems": [
     {
       "frontendId": "111",
@@ -124,6 +124,26 @@
           "path": "leetcode/0572-subtree-of-another-tree/0572-subtree-of-another-tree.cpp",
           "sha": "ba50f4e2b6b88a638dacbe477e052e617fb0dbf5",
           "lastSyncedAt": "2026-10-23T18:02:13.407Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1202",
+      "title": "Smallest String With Swaps",
+      "slug": "smallest-string-with-swaps",
+      "problemName": "1202-smallest-string-with-swaps",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-string-with-swaps/",
+      "folderPath": "leetcode/1202-smallest-string-with-swaps/",
+      "readmePath": "leetcode/1202-smallest-string-with-swaps/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1202-smallest-string-with-swaps.cpp",
+          "path": "leetcode/1202-smallest-string-with-swaps/1202-smallest-string-with-swaps.cpp",
+          "sha": "e748044edc354f03d6587553f1f11b1b24674ac9",
+          "lastSyncedAt": "2026-12-02T14:22:17.101Z"
         }
       ]
     },
