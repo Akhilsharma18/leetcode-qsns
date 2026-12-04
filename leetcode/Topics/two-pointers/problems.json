@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-11-17T19:29:53.605Z",
+  "updatedAt": "2026-12-04T23:22:04.240Z",
   "problems": [
     {
       "frontendId": "5",
@@ -564,6 +564,26 @@
           "path": "leetcode/3867-sum-of-gcd-of-formed-pairs/3867-sum-of-gcd-of-formed-pairs.cpp",
           "sha": "975843e60d460553386593cca4ac04195b6ce903",
           "lastSyncedAt": "2026-10-23T17:53:18.644Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3884",
+      "title": "First Matching Character From Both Ends",
+      "slug": "first-matching-character-from-both-ends",
+      "problemName": "3884-first-matching-character-from-both-ends",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/first-matching-character-from-both-ends/",
+      "folderPath": "leetcode/3884-first-matching-character-from-both-ends/",
+      "readmePath": "leetcode/3884-first-matching-character-from-both-ends/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3884-first-matching-character-from-both-ends.cpp",
+          "path": "leetcode/3884-first-matching-character-from-both-ends/3884-first-matching-character-from-both-ends.cpp",
+          "sha": "bcf45b42d70b1d85ae6e5c7e8b826780a3a31288",
+          "lastSyncedAt": "2026-12-04T23:22:04.240Z"
         }
       ]
     }
