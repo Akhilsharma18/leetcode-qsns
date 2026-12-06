@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-02T14:22:17.101Z",
+  "updatedAt": "2026-12-06T18:14:46.648Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1544,6 +1544,26 @@
           "path": "leetcode/2091-removing-minimum-and-maximum-from-array/2091-removing-minimum-and-maximum-from-array.cpp",
           "sha": "53cd8e47146f38ceaad9b51c720f10268240dc4b",
           "lastSyncedAt": "2026-10-24T05:41:15.370Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2097",
+      "title": "Valid Arrangement of Pairs",
+      "slug": "valid-arrangement-of-pairs",
+      "problemName": "2097-valid-arrangement-of-pairs",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-arrangement-of-pairs/",
+      "folderPath": "leetcode/2097-valid-arrangement-of-pairs/",
+      "readmePath": "leetcode/2097-valid-arrangement-of-pairs/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2097-valid-arrangement-of-pairs.cpp",
+          "path": "leetcode/2097-valid-arrangement-of-pairs/2097-valid-arrangement-of-pairs.cpp",
+          "sha": "c7212401af7f4b843d7c449ab058c8658a489bf7",
+          "lastSyncedAt": "2026-12-06T18:14:46.648Z"
         }
       ]
     },
