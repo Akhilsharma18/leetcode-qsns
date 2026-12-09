@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-06T18:14:46.648Z",
+  "updatedAt": "2026-12-09T17:12:15.938Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1684,6 +1684,26 @@
           "path": "leetcode/2267-check-if-there-is-a-valid-parentheses-string-path/2267-check-if-there-is-a-valid-parentheses-string-path.cpp",
           "sha": "20236ba50f2f1a7fbc3c162f551eecf495a13989",
           "lastSyncedAt": "2026-10-24T05:37:13.279Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2301",
+      "title": "Match Substring After Replacement",
+      "slug": "match-substring-after-replacement",
+      "problemName": "2301-match-substring-after-replacement",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/match-substring-after-replacement/",
+      "folderPath": "leetcode/2301-match-substring-after-replacement/",
+      "readmePath": "leetcode/2301-match-substring-after-replacement/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2301-match-substring-after-replacement.cpp",
+          "path": "leetcode/2301-match-substring-after-replacement/2301-match-substring-after-replacement.cpp",
+          "sha": "743358c91f1eced6b6a55ad7505bf01338200c93",
+          "lastSyncedAt": "2026-12-09T17:12:15.938Z"
         }
       ]
     },
