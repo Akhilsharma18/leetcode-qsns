@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-07T14:30:29.639Z",
+  "updatedAt": "2026-12-09T17:12:15.938Z",
   "problems": [
     {
       "frontendId": "3",
@@ -944,6 +944,26 @@
           "path": "leetcode/2213-longest-substring-of-one-repeating-character/2213-longest-substring-of-one-repeating-character.cpp",
           "sha": "3a9a5e761e18b0bc7bf0910847d5001f11c8b779",
           "lastSyncedAt": "2026-10-24T05:44:15.399Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2301",
+      "title": "Match Substring After Replacement",
+      "slug": "match-substring-after-replacement",
+      "problemName": "2301-match-substring-after-replacement",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/match-substring-after-replacement/",
+      "folderPath": "leetcode/2301-match-substring-after-replacement/",
+      "readmePath": "leetcode/2301-match-substring-after-replacement/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2301-match-substring-after-replacement.cpp",
+          "path": "leetcode/2301-match-substring-after-replacement/2301-match-substring-after-replacement.cpp",
+          "sha": "743358c91f1eced6b6a55ad7505bf01338200c93",
+          "lastSyncedAt": "2026-12-09T17:12:15.938Z"
         }
       ]
     },
