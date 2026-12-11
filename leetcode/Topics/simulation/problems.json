@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-11-26T12:38:11.590Z",
+  "updatedAt": "2026-12-11T10:37:05.969Z",
   "problems": [
     {
       "frontendId": "43",
@@ -164,6 +164,26 @@
           "path": "leetcode/2161-partition-array-according-to-given-pivot/2161-partition-array-according-to-given-pivot.cpp",
           "sha": "e7453ea793676557f0551cb7ef735587ab8de29e",
           "lastSyncedAt": "2026-10-23T17:58:12.973Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2295",
+      "title": "Replace Elements in an Array",
+      "slug": "replace-elements-in-an-array",
+      "problemName": "2295-replace-elements-in-an-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/replace-elements-in-an-array/",
+      "folderPath": "leetcode/2295-replace-elements-in-an-array/",
+      "readmePath": "leetcode/2295-replace-elements-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2295-replace-elements-in-an-array.cpp",
+          "path": "leetcode/2295-replace-elements-in-an-array/2295-replace-elements-in-an-array.cpp",
+          "sha": "f629f10235902aeab75407465ce0edb25acfbbd3",
+          "lastSyncedAt": "2026-12-11T10:37:05.969Z"
         }
       ]
     },
