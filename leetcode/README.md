@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 94 | 32 | 55 | 7 |
+| 95 | 32 | 56 | 7 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 6 days | 74 |
+| 1 days | 6 days | 75 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-07 | 1 |
 | 2026-11-11 | 1 |
 | 2026-11-13 | 1 |
 | 2026-11-14 | 1 |
@@ -29,15 +28,16 @@ Contains topicwise list of solved problems.
 | 2026-11-30 | 2 |
 | 2026-12-02 | 1 |
 | 2026-12-09 | 1 |
+| 2026-12-11 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 63 | 67% |
-| String | 26 | 28% |
+| Array | 64 | 67% |
+| String | 26 | 27% |
+| Hash Table | 20 | 21% |
 | Dynamic Programming | 19 | 20% |
-| Hash Table | 19 | 20% |
 | Math | 17 | 18% |
 | Matrix | 14 | 15% |
 | Two Pointers | 14 | 15% |
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 153 |
+| [Array](Topics/array/) | 154 |
 | [Backtracking](Topics/backtracking/) | 5 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 3 |
 | [Binary Search](Topics/binary-search/) | 20 |
@@ -80,7 +80,7 @@ Contains topicwise list of solved problems.
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 4 |
 | [Greedy](Topics/greedy/) | 36 |
 | [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 53 |
+| [Hash Table](Topics/hash-table/) | 54 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 13 |
 | [Impartial Game](Topics/impartial-game/) | 2 |
 | [Interactive](Topics/interactive/) | 1 |
@@ -104,7 +104,7 @@ Contains topicwise list of solved problems.
 | [Recursion](Topics/recursion/) | 6 |
 | [Segment Tree](Topics/segment-tree/) | 8 |
 | [Shortest Path](Topics/shortest-path/) | 2 |
-| [Simulation](Topics/simulation/) | 16 |
+| [Simulation](Topics/simulation/) | 17 |
 | [Sliding Window](Topics/sliding-window/) | 12 |
 | [Sorting](Topics/sorting/) | 44 |
 | [Sprague–Grundy Theorem](Topics/sprague-grundy-theorem/) | 1 |
